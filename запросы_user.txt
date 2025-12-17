@@ -1,0 +1,39 @@
+шаблоны запросов
+
+create user POST
+--------------------- 
+http://localhost:8082/users
+{
+  "username": "",
+  "password": ""
+}
+---------------------
+
+update user PATCH
+---------------------
+http://localhost:8082/users/id
+{
+  "username": "",
+  "password": ""
+}
+---------------------
+
+delete user DELETE
+---------------------
+http://localhost:8082/users/id
+---------------------
+
+list user GET
+---------------------
+http://localhost:8082/users
+---------------------
+
+get user by id GET
+---------------------
+http://localhost:8082/users/id
+---------------------
+
+user sort GET
+---------------------
+http://localhost:8082/users?sort=&order=&limit=&offset=
+---------------------
